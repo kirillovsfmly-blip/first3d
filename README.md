@@ -27,7 +27,7 @@ A custom 3D voxel engine prototype built from scratch in Python using `pygame`. 
 
 1. **Clone the repository:**
    ```bash
-   git https://github.com/kirillovsfmly-blip/first3d.git
+   git clone https://github.com/kirillovsfmly-blip/first3d.git
    cd first3d
    ```
 
